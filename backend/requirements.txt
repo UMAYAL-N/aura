@@ -6,7 +6,7 @@ langchain-openai==0.0.5
 openai>=1.10.0
 faiss-cpu==1.7.4
 pydantic==2.5.0
-python-multipart==0.0.6
+python-multipart==0.0.31
 aiofiles==23.2.1
 sentence-transformers==2.2.2
 numpy==1.24.3
